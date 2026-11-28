@@ -1,7 +1,7 @@
 [gd_resource type="StandardMaterial3D" format=3 uid="uid://eqanrnfxcbts"]
 
-[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_1wy1g"]
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_7chwx"]
 
 [resource]
 albedo_color = Color(0.3403393, 0.34033933, 0.3403393, 1)
-albedo_texture = SubResource("NoiseTexture2D_1wy1g")
+albedo_texture = SubResource("NoiseTexture2D_7chwx")

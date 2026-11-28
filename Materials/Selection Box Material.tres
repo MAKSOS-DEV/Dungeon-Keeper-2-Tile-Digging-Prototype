@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://csvybxhbxwjw7"]
+
+[ext_resource type="Texture2D" uid="uid://filjuyxphcvk" path="res://Materials/Textures/SelectionBoxTexture.png" id="1_wkycn"]
+
+[resource]
+transparency = 1
+cull_mode = 2
+shading_mode = 0
+albedo_color = Color(0, 0.61403203, 0.9792561, 1)
+albedo_texture = ExtResource("1_wkycn")

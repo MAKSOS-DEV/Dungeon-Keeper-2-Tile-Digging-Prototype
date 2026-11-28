@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dupieg66biota"]
 
 [ext_resource type="Script" uid="uid://cscand3kq16xh" path="res://Player/player.gd" id="1_3qydi"]
+[ext_resource type="ArrayMesh" uid="uid://deg6nvgsri67h" path="res://Player/Camera/CursorBox/Selection Box.res" id="2_q3lat"]
 
 [node name="Player" type="CharacterBody3D" unique_id=1992454429]
 script = ExtResource("1_3qydi")
@@ -8,5 +9,11 @@ script = ExtResource("1_3qydi")
 [node name="CamPivot" type="Node3D" parent="." unique_id=1794132358]
 
 [node name="Camera3D" type="Camera3D" parent="CamPivot" unique_id=580584336]
-transform = Transform3D(1, 0, 0, 0, 0.7071068, 0.7071068, 0, -0.7071068, 0.7071068, 0, 4, 3)
+transform = Transform3D(1, 0, 0, 0, 0.7071068, 0.7071068, 0, -0.7071068, 0.7071068, 0, 10, 9)
 current = true
+
+[node name="Cursor" type="Node3D" parent="." unique_id=1606850355]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Cursor" unique_id=352576616]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.009783983, -0.007875919, -0.0008814335)
+mesh = ExtResource("2_q3lat")

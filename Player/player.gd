@@ -9,9 +9,9 @@ extends CharacterBody3D
 @export var maxZoom := 90.0
 
 #Constants --------------------------------------------------------------------||
-const SPEED = 7.5
+const SPEED = 17.0
 const ROTATIONSPEED = 0.05
-const ZOOMSPEED = 1.2
+const ZOOMSPEED = 4.0
 
 func _process(_delta: float) -> void:
 	pass
