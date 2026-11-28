@@ -1,16 +1,40 @@
 extends CharacterBody3D
 
+#Referecnes -------------------------------------------------------------------||
+@onready var pivot := $CamPivot
+@onready var camera := $CamPivot/Camera3D
 
-const SPEED = 5.0
-const JUMP_VELOCITY = 4.5
+#Exposed Vars -----------------------------------------------------------------||
+@export var minZoom := 50.0
+@export var maxZoom := 90.0
+
+#Constants --------------------------------------------------------------------||
+const SPEED = 7.5
+const ROTATIONSPEED = 0.05
+const ZOOMSPEED = 1.2
+
+func _process(_delta: float) -> void:
+	pass
+
+func _physics_process(_delta: float) -> void:
+	if Input.is_action_just_pressed("pause"):
+		get_tree().quit()
+
+	if Input.is_action_pressed("rotateLeft"):
+		pivot.rotation.y += ROTATIONSPEED
+	if Input.is_action_pressed("rotateRight"):
+		pivot.rotation.y += -ROTATIONSPEED
+
+	if Input.is_action_just_pressed("zoomIn"):
+		camera.fov = clamp(camera.fov - ZOOMSPEED, minZoom, maxZoom)
+		print(camera.fov)
+	if Input.is_action_just_pressed("zoomOut"):
+		camera.fov = clamp(camera.fov + ZOOMSPEED, minZoom, maxZoom)
+		print(camera.fov)
 
 
-func _physics_process(delta: float) -> void:
-
-	# Get the input direction and handle the movement/deceleration.
-	# As good practice, you should replace UI actions with custom gameplay actions.
-	var input_dir := Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down")
-	var direction := (transform.basis * Vector3(input_dir.x, 0, input_dir.y)).normalized()
+	var input_dir := Input.get_vector("moveLeft", "moveRight", "moveForward", "moveBackward")
+	var direction = (pivot.transform.basis * Vector3(input_dir.x, 0, input_dir.y)).normalized()
 	if direction:
 		velocity.x = direction.x * SPEED
 		velocity.z = direction.z * SPEED

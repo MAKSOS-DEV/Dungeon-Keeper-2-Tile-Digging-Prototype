@@ -1,10 +1,35 @@
 [gd_scene format=3 uid="uid://eqbmnb3d0ja8"]
 
-[ext_resource type="PackedScene" uid="uid://b00xeiu6thrtc" path="res://Level/Placeholder Terrain.fbx" id="1_1wy1g"]
-[ext_resource type="PackedScene" uid="uid://camw6mklswqf7" path="res://Level/Placeholder Floor.fbx" id="2_vad1a"]
+[ext_resource type="ArrayMesh" uid="uid://cp05d64pc10lr" path="res://Level/Models/Terrain.res" id="1_vad1a"]
+[ext_resource type="Material" uid="uid://eqanrnfxcbts" path="res://Materials/TerrainPH.tres" id="2_t065x"]
+[ext_resource type="PackedScene" uid="uid://dupieg66biota" path="res://Player/Player.tscn" id="3_vad1a"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_t065x"]
+sky_top_color = Color(0.35208037, 0.43999726, 0.5742073, 1)
+sky_horizon_color = Color(0.4471476, 0.46912682, 0.50267935, 1)
+ground_bottom_color = Color(0, 0, 0, 1)
+ground_horizon_color = Color(0.4471476, 0.46912682, 0.50267935, 1)
+
+[sub_resource type="Sky" id="Sky_romof"]
+sky_material = SubResource("ProceduralSkyMaterial_t065x")
+
+[sub_resource type="Environment" id="Environment_hyf1s"]
+background_mode = 2
+sky = SubResource("Sky_romof")
 
 [node name="Main Level" type="Node3D" unique_id=1599174625]
 
-[node name="Placeholder Terrain" parent="." unique_id=1265102581 instance=ExtResource("1_1wy1g")]
+[node name="Terrain" type="MeshInstance3D" parent="." unique_id=374929232]
+mesh = ExtResource("1_vad1a")
+surface_material_override/0 = ExtResource("2_t065x")
 
-[node name="Placeholder Floor" parent="." unique_id=1524816993 instance=ExtResource("2_vad1a")]
+[node name="Player" parent="." unique_id=62864826 instance=ExtResource("3_vad1a")]
+
+[node name="ENV&Lights" type="Node" parent="." unique_id=2126186044]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="ENV&Lights" unique_id=75950064]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="ENV&Lights" unique_id=208217527]
+environment = SubResource("Environment_hyf1s")

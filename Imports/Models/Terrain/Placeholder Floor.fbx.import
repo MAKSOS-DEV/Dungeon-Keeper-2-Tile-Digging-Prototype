@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://camw6mklswqf7"
-path="res://.godot/imported/Placeholder Floor.fbx-3d773d18b5f10588aa42e96abbd4d390.scn"
+path="res://.godot/imported/Placeholder Floor.fbx-45a2e8030e73bcc56beda090587bafc6.scn"
 
 [deps]
 
-source_file="res://Level/Placeholder Floor.fbx"
-dest_files=["res://.godot/imported/Placeholder Floor.fbx-3d773d18b5f10588aa42e96abbd4d390.scn"]
+source_file="res://Imports/Models/Terrain/Placeholder Floor.fbx"
+dest_files=["res://.godot/imported/Placeholder Floor.fbx-45a2e8030e73bcc56beda090587bafc6.scn"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b00xeiu6thrtc"
-path="res://.godot/imported/Placeholder Terrain.fbx-254db655addb5abfc19d9114d967564b.scn"
+path="res://.godot/imported/Placeholder Terrain.fbx-6bee0c5cc8995e7a97903aa0b3cfe65d.scn"
 
 [deps]
 
-source_file="res://Level/Placeholder Terrain.fbx"
-dest_files=["res://.godot/imported/Placeholder Terrain.fbx-254db655addb5abfc19d9114d967564b.scn"]
+source_file="res://Imports/Models/Terrain/Placeholder Terrain.fbx"
+dest_files=["res://.godot/imported/Placeholder Terrain.fbx-6bee0c5cc8995e7a97903aa0b3cfe65d.scn"]
 
 [params]
 
@@ -39,7 +39,19 @@ import_script/path=""
 materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
-_subresources={}
+_subresources={
+"meshes": {
+"Cube": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 20.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://ExtractedMesh.res",
+"save_to_file/path": "uid://cp05d64pc10lr"
+}
+}
+}
 fbx/importer=0
 fbx/allow_geometry_helper_nodes=false
 fbx/embedded_image_handling=1
