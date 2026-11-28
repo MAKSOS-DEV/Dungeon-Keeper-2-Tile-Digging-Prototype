@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="DKII Remake Attempt 2"
+config/name="Dungeon Keeper 2 Tile Digging Prototype"
 config/description="My second attempt at recreating Dungeon Keeper 2, this time after college. This is a prototype for the tile digging system, meant to be used in protfolio/shown as proof of progress to university recruiters.
 
 Made with Godot 4.7.2.stable and Blender 5.3"
