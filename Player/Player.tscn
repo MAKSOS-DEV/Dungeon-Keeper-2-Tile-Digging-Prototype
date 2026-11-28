@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dupieg66biota"]
+
+[ext_resource type="Script" uid="uid://cscand3kq16xh" path="res://Player/player.gd" id="1_3qydi"]
+
+[node name="Player" type="CharacterBody3D" unique_id=62864826]
+script = ExtResource("1_3qydi")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=580584336]
+transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 0, 0)
+current = true
