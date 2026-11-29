@@ -3,6 +3,7 @@
 [ext_resource type="ArrayMesh" uid="uid://cp05d64pc10lr" path="res://Level/Models/Terrain.res" id="1_vad1a"]
 [ext_resource type="Material" uid="uid://eqanrnfxcbts" path="res://Materials/TerrainPH.tres" id="2_t065x"]
 [ext_resource type="PackedScene" uid="uid://dupieg66biota" path="res://Player/Player.tscn" id="3_vad1a"]
+[ext_resource type="PackedScene" uid="uid://dt2qicmon851w" path="res://Player/cursor.tscn" id="4_t065x"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_t065x"]
 sky_top_color = Color(0.35208037, 0.43999726, 0.5742073, 1)
@@ -20,10 +21,13 @@ sky = SubResource("Sky_romof")
 [node name="Main Level" type="Node3D" unique_id=1599174625]
 
 [node name="Terrain" type="MeshInstance3D" parent="." unique_id=374929232]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 0, -19)
 mesh = ExtResource("1_vad1a")
 surface_material_override/0 = ExtResource("2_t065x")
 
 [node name="Player" parent="." unique_id=62864826 instance=ExtResource("3_vad1a")]
+
+[node name="Cursor" parent="." unique_id=1955637512 instance=ExtResource("4_t065x")]
 
 [node name="ENV&Lights" type="Node" parent="." unique_id=2126186044]
 

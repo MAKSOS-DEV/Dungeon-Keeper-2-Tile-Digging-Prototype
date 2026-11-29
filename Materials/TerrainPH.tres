@@ -1,7 +1,10 @@
 [gd_resource type="StandardMaterial3D" format=3 uid="uid://eqanrnfxcbts"]
 
-[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_7chwx"]
+[sub_resource type="DrawableTexture2D" id="DrawableTexture2D_skekg"]
 
 [resource]
-albedo_color = Color(0.3403393, 0.34033933, 0.3403393, 1)
-albedo_texture = SubResource("NoiseTexture2D_7chwx")
+albedo_texture = SubResource("DrawableTexture2D_skekg")
+uv1_scale = Vector3(0.115, 0.115, 0.115)
+uv1_triplanar = true
+uv1_world_triplanar = true
+uv2_scale = Vector3(0.42, 0.42, 0.42)
