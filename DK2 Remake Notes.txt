@@ -1,0 +1,12 @@
+# Definitions --------------------------------------------------||
+
+Vertices are points in 3D space, where each one stores their own coordinates in the form of a vector 3. (Length, width and height)
+
+Edges are lines connecting two vertices, and are made up of half-edges. Each half edge has a direction going from one vertex to another. Edges are made up of two, one with vertex A -> vertex B, and the other with vertex B -> vertex A. They are known as twins of each other, and run parallel along the edge (See diagram A1). Half-edges exist because each side of an edge belongs to a different triangle, and each half-edge knows what triangle it belongs to (is on its left).
+
+Faces are the interior of an area and can consist of triangles, quads and n-gons. each triangle is made up three edges, three half-edges, and three vertices. Quads are made up of two triangles and anything greater than two is considered an n-gon.
+
+Delaunay triangulation is arranging a set of points into triangles in the best way possible, meaning no triangle is too skinny. Each triangle has a circumcircle, which is the smallest possible circle that touches all three corners. Delaunay triangulation is basically ensuring that no point from the given set, falls inside of the circumcircle of any triangle. This way each triangle is as close to an equilateral as possible.
+
+
+# Definitions --------------------------------------------------||

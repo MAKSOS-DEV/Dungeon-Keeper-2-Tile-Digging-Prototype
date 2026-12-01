@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dt2qicmon851w"]
 
-[ext_resource type="Script" uid="uid://dfn4qqu1pjit7" path="res://Player/cursor.gd" id="1_0caf4"]
+[ext_resource type="Script" uid="uid://dfn4qqu1pjit7" path="res://Player/Cursor/cursor.gd" id="1_0caf4"]
 [ext_resource type="ArrayMesh" uid="uid://dskl0adp18rm6" path="res://Player/Camera/CursorBox/Selection Box.res" id="2_j0hom"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_jp86i"]
