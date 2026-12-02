@@ -6,7 +6,10 @@ Edges are lines connecting two vertices, and are made up of half-edges. Each hal
 
 Faces are the interior of an area and can consist of triangles, quads and n-gons. each triangle is made up three edges, three half-edges, and three vertices. Quads are made up of two triangles and anything greater than two is considered an n-gon.
 
-Delaunay triangulation is arranging a set of points into triangles in the best way possible, meaning no triangle is too skinny. Each triangle has a circumcircle, which is the smallest possible circle that touches all three corners. Delaunay triangulation is basically ensuring that no point from the given set, falls inside of the circumcircle of any triangle. This way each triangle is as close to an equilateral as possible.
+Delaunay triangulation is arranging a set of points into triangles in the best way possible, meaning no triangle is too skinny/flat. Each triangle has a circumcircle, which is the smallest possible circle that touches all three corners. Delaunay triangulation is basically ensuring that no point from the given set, falls inside of the circumcircle of any triangle. This way each triangle is as close to an equilateral as possible.
 
+Bowyer-Watson algorithm is a way of figuring out and apply Delaunay triangulation. It's an incremental algorithm, meaning whenever a piece of data changes (outcome), it tries to save time by only recalculating data that the outcome depends on. It works by putting the set of points inside of a giant temporary helper triangle, picking one point and checking every single existing triangle's circumcircle to see whether the point falls within one. If that happens, any triangle that falls within a circumcircle gets marked as bad, deleted and leaves you with a hole/cavity. Lastly, we create a new point that connects to every edge along the hole's cavity, before going back to step 1 and repeating the process until no bad triangles are found.
+
+Lawson's flip algorithm
 
 # Definitions --------------------------------------------------||
