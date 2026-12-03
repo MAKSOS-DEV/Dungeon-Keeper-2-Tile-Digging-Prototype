@@ -16,7 +16,7 @@ config/description="My second attempt at recreating Dungeon Keeper 2, this time 
 Made with Godot 4.7.2.stable and Blender 5.3"
 run/main_scene="uid://eqbmnb3d0ja8"
 config/features=PackedStringArray("4.7", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="uid://bney2orgtu567"
 
 [display]
 
