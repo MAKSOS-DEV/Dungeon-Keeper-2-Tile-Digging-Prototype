@@ -10,6 +10,6 @@ Delaunay triangulation is arranging a set of points into triangles in the best w
 
 Bowyer-Watson algorithm is a way of figuring out and apply Delaunay triangulation. It's an incremental algorithm, meaning whenever a piece of data changes (outcome), it tries to save time by only recalculating data that the outcome depends on. It works by putting the set of points inside of a giant temporary helper triangle, picking one point and checking every single existing triangle's circumcircle to see whether the point falls within one. If that happens, any triangle that falls within a circumcircle gets marked as bad, deleted and leaves you with a hole/cavity. Lastly, we create a new point that connects to every edge along the hole's cavity, before going back to step 1 and repeating the process until no bad triangles are found.
 
-Lawson's flip algorithm
+Lawson's flip algorithm is another way of turning a set of triangles into Delaunay triangulation. It's iterative rather than incremental, and works by swapping bad edges with their other diagonal of the quadrilateral. It starts from any valid triangle from the point set and checks each shared edge between the two adjacent triangles, edges that fall into another triangle's circumcircle get marked as bad and are flipped, this is repeated until no illegal edges are present in the set.
 
 # Definitions --------------------------------------------------||
